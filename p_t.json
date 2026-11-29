@@ -1,6 +1,6 @@
 {
  "project_key": "homeshare_atfl",
- "generated_at_kst": "2026-11-30T02:15:03+09:00",
+ "generated_at_kst": "2026-11-30T03:15:03+09:00",
  "window_days": 7,
  "row_count": 2525,
  "rows": [
@@ -68293,8 +68293,8 @@
    "outside_count": 3,
    "review_count": 24,
    "download_fail_count": 0,
-   "started_at": "2026-11-29T14:00:02+09:00",
-   "completed_at": "2026-11-29T14:09:08+09:00",
+   "started_at": "2026-11-30T02:32:03+09:00",
+   "completed_at": "2026-11-30T02:41:01+09:00",
    "error_message": null,
    "region": null,
    "retailer_id": null,
@@ -68342,7 +68342,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP7PYCQ9XH7GWWF06AR92:CAROUSEL:1",
@@ -68376,7 +68376,7 @@
    "verdict": "OK",
    "score": 0.9911,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP80X3W67JR6X96TT3C41:BANNER:1",
@@ -68410,7 +68410,7 @@
    "verdict": "OK",
    "score": 0.9591,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP80X3W67JR6X96TT3C41:BANNER:2",
@@ -68444,7 +68444,7 @@
    "verdict": "OK",
    "score": 0.9667,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP81P1M0HNE9FP5CCR22Q:BANNER:1",
@@ -68478,7 +68478,7 @@
    "verdict": "OK",
    "score": 0.9654,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP81P1M0HNE9FP5CCR22Q:CAROUSEL:1",
@@ -68512,7 +68512,7 @@
    "verdict": "OK",
    "score": 0.9969,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP84056BNPF2XFBGK5VAD:BANNER:1",
@@ -68546,7 +68546,7 @@
    "verdict": "OK",
    "score": 0.973,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP84056BNPF2XFBGK5VAD:BANNER:2",
@@ -68580,7 +68580,7 @@
    "verdict": "OK",
    "score": 0.9604,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP84056BNPF2XFBGK5VAD:CAROUSEL:1",
@@ -68614,7 +68614,7 @@
    "verdict": "OK",
    "score": 0.979,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP84SN01HXE7G8P6MSP3B:BANNER:1",
@@ -68648,7 +68648,7 @@
    "verdict": "OUTSIDE",
    "score": 0.4449,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP84SN01HXE7G8P6MSP3B:BANNER:2",
@@ -68682,7 +68682,7 @@
    "verdict": "REVIEW",
    "score": 0.6308,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP84SN01HXE7G8P6MSP3B:CAROUSEL:1",
@@ -68716,7 +68716,7 @@
    "verdict": "OK",
    "score": 0.9843,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP8603PBEZ30CZ08H5HAE:BANNER:1",
@@ -68750,7 +68750,7 @@
    "verdict": "OK",
    "score": 0.9449,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP8603PBEZ30CZ08H5HAE:BANNER:2",
@@ -68784,7 +68784,7 @@
    "verdict": "OK",
    "score": 0.9744,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP8603PBEZ30CZ08H5HAE:BANNER:3",
@@ -68818,7 +68818,7 @@
    "verdict": "OK",
    "score": 0.9709,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP8603PBEZ30CZ08H5HAE:BANNER:4",
@@ -68852,7 +68852,7 @@
    "verdict": "OK",
    "score": 0.924,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GJP8603PBEZ30CZ08H5HAE:CAROUSEL:1",
@@ -68886,7 +68886,7 @@
    "verdict": "OK",
    "score": 0.9478,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP434XP090DS3DFJW0436B:CAROUSEL:1",
@@ -68920,7 +68920,7 @@
    "verdict": "REVIEW",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP435ZPTMH3RFK6964HYE0:CAROUSEL:1",
@@ -68954,7 +68954,7 @@
    "verdict": "OK",
    "score": 0.9824,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP436RWDC0WAWEVA6G8VRW:CAROUSEL:1",
@@ -68988,7 +68988,7 @@
    "verdict": "OK",
    "score": 0.9837,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP437QM9NTMZ7Q1XYY5AWK:CAROUSEL:1",
@@ -69022,7 +69022,7 @@
    "verdict": "OK",
    "score": 0.9916,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP438FX4F6ZGMNV0RCCJVN:BANNER:1",
@@ -69056,7 +69056,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP438FX4F6ZGMNV0RCCJVN:CAROUSEL:1",
@@ -69090,7 +69090,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP4395E6JGXF89DF7Y78W6:BANNER:1",
@@ -69124,7 +69124,7 @@
    "verdict": "OK",
    "score": 0.9835,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP4395E6JGXF89DF7Y78W6:BANNER:2",
@@ -69158,7 +69158,7 @@
    "verdict": "OK",
    "score": 0.9623,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP4395E6JGXF89DF7Y78W6:CAROUSEL:1",
@@ -69192,7 +69192,7 @@
    "verdict": "OK",
    "score": 0.9874,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43AJ14VEP5RHEB6AHEJS:BANNER:1",
@@ -69226,7 +69226,7 @@
    "verdict": "OK",
    "score": 0.9816,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43B91994TZQJ715XCH7K:BANNER:1",
@@ -69260,7 +69260,7 @@
    "verdict": "OK",
    "score": 0.9649,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43C0AMX0S6ET9Q8J51WQ:BANNER:1",
@@ -69294,7 +69294,7 @@
    "verdict": "OK",
    "score": 0.905,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43CRGPZXZQWP0MDM0NSH:BANNER:1",
@@ -69328,7 +69328,7 @@
    "verdict": "OUTSIDE",
    "score": 0.4177,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43CRGPZXZQWP0MDM0NSH:CAROUSEL:1",
@@ -69362,7 +69362,7 @@
    "verdict": "OK",
    "score": 0.9747,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43DG391E5993ZQ61EWN5:BANNER:1",
@@ -69396,7 +69396,7 @@
    "verdict": "OK",
    "score": 0.9921,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43DG391E5993ZQ61EWN5:CAROUSEL:1",
@@ -69430,7 +69430,7 @@
    "verdict": "OK",
    "score": 0.9647,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43E67S81RQ54Y714BJYY:BANNER:1",
@@ -69464,7 +69464,7 @@
    "verdict": "OK",
    "score": 0.9925,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43E67S81RQ54Y714BJYY:CAROUSEL:1",
@@ -69498,7 +69498,7 @@
    "verdict": "OK",
    "score": 0.9916,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43F08QMJQNSQH8BB95ZE:BANNER:1",
@@ -69532,7 +69532,7 @@
    "verdict": "OK",
    "score": 0.9825,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43F08QMJQNSQH8BB95ZE:CAROUSEL:1",
@@ -69566,7 +69566,7 @@
    "verdict": "OK",
    "score": 0.9084,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43FWYH9BCK6BC4Q6KJ3W:BANNER:1",
@@ -69600,7 +69600,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43GQQXR0FTMB3NEG273Y:BANNER:1",
@@ -69634,7 +69634,7 @@
    "verdict": "OK",
    "score": 0.9687,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43GQQXR0FTMB3NEG273Y:CAROUSEL:1",
@@ -69668,7 +69668,7 @@
    "verdict": "OK",
    "score": 0.9821,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43HGCSM0E1VD3G02W0BA:BANNER:1",
@@ -69702,7 +69702,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43HGCSM0E1VD3G02W0BA:CAROUSEL:1",
@@ -69736,7 +69736,7 @@
    "verdict": "OK",
    "score": 0.9883,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:1",
@@ -69770,7 +69770,7 @@
    "verdict": "OK",
    "score": 0.9671,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:2",
@@ -69804,7 +69804,7 @@
    "verdict": "OK",
    "score": 0.9357,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:3",
@@ -69838,7 +69838,7 @@
    "verdict": "OK",
    "score": 0.9415,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:4",
@@ -69872,7 +69872,7 @@
    "verdict": "OK",
    "score": 0.9427,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:5",
@@ -69906,7 +69906,7 @@
    "verdict": "OK",
    "score": 0.8021,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:6",
@@ -69940,7 +69940,7 @@
    "verdict": "REVIEW",
    "score": 0.9866,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:7",
@@ -69974,7 +69974,7 @@
    "verdict": "REVIEW",
    "score": 0.9418,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:BANNER:8",
@@ -70008,7 +70008,7 @@
    "verdict": "REVIEW",
    "score": 0.9433,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43JMN22JCR9E2PD8T0DZ:CAROUSEL:1",
@@ -70042,7 +70042,7 @@
    "verdict": "OK",
    "score": 0.99,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43KMRXCKS228GCK11PV0:CAROUSEL:1",
@@ -70076,7 +70076,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43MBW25DGKFP0CE8ES5A:CAROUSEL:1",
@@ -70110,7 +70110,7 @@
    "verdict": "OK",
    "score": 0.9908,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43NC21WTW400VEV152QD:CAROUSEL:1",
@@ -70144,7 +70144,7 @@
    "verdict": "OK",
    "score": 0.9963,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GP43PGW5NGBE95GHGQQXR5:CAROUSEL:1",
@@ -70178,7 +70178,7 @@
    "verdict": "OK",
    "score": 0.9956,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHYVGCC6EEFMKHC0K2GR3:CAROUSEL:1",
@@ -70212,7 +70212,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHYW7D8A939NWGP9F8VMP:CAROUSEL:1",
@@ -70246,7 +70246,7 @@
    "verdict": "OK",
    "score": 0.9931,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHYX03WDQX20RFFK8ER7D:BANNER:1",
@@ -70280,7 +70280,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHYXNYBZJEJG8XMR4JRY0:CAROUSEL:1",
@@ -70314,7 +70314,7 @@
    "verdict": "OK",
    "score": 0.9755,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHYYB7A9J91WMYBR4BQTX:CAROUSEL:1",
@@ -70348,7 +70348,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHYZ8QN8AF5F3S0EMR5VZ:CAROUSEL:1",
@@ -70382,7 +70382,7 @@
    "verdict": "OK",
    "score": 0.9724,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHZ038DTVC92YMNMCHJQ8:BANNER:1",
@@ -70416,7 +70416,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHZ038DTVC92YMNMCHJQ8:CAROUSEL:1",
@@ -70450,7 +70450,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHZ0VER1CEF2Z83D5N7YP:BANNER:1",
@@ -70484,7 +70484,7 @@
    "verdict": "OK",
    "score": 0.9577,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GSHZ0VER1CEF2Z83D5N7YP:CAROUSEL:1",
@@ -70518,7 +70518,7 @@
    "verdict": "OK",
    "score": 0.9425,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZSVQ8W6A94JCMPNW3S2E:BANNER:1",
@@ -70552,7 +70552,7 @@
    "verdict": "OK",
    "score": 0.9996,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZSWRNX2DEY9CH273JADT:BANNER:1",
@@ -70586,7 +70586,7 @@
    "verdict": "OK",
    "score": 0.9623,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZSXRM6DV8JWZRTMMJPB2:CAROUSEL:1",
@@ -70620,7 +70620,7 @@
    "verdict": "OK",
    "score": 0.981,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZSZ0ZAW5ADJ5VD433J1C:BANNER:1",
@@ -70654,7 +70654,7 @@
    "verdict": "OK",
    "score": 0.9133,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZSZ0ZAW5ADJ5VD433J1C:BANNER:2",
@@ -70688,7 +70688,7 @@
    "verdict": "OK",
    "score": 0.9851,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT00QYEGZXATTJVQ1WXC:BANNER:1",
@@ -70722,7 +70722,7 @@
    "verdict": "OK",
    "score": 0.9983,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT0W15WF3MSEG1PP710A:BANNER:1",
@@ -70756,7 +70756,7 @@
    "verdict": "OK",
    "score": 0.9985,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT1VJ909VZ1R4GD9CXRC:BANNER:1",
@@ -70790,7 +70790,7 @@
    "verdict": "OK",
    "score": 0.9806,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT2RQDR3S0QNP25E60XE:BANNER:1",
@@ -70824,7 +70824,7 @@
    "verdict": "OK",
    "score": 0.9523,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT3FSEDB850BNCC57DDG:BANNER:1",
@@ -70858,7 +70858,7 @@
    "verdict": "OK",
    "score": 0.9913,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT48J8Q5BZHPWN8F690H:BANNER:1",
@@ -70892,7 +70892,7 @@
    "verdict": "OK",
    "score": 0.9852,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT5DH3TCSAYEGQXR32V7:BANNER:1",
@@ -70926,7 +70926,7 @@
    "verdict": "OK",
    "score": 0.9995,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT6HEG1WD9C8FWDJBTBG:BANNER:1",
@@ -70960,7 +70960,7 @@
    "verdict": "OK",
    "score": 0.9894,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT7YB4RXXHEPF630R5R8:BANNER:1",
@@ -70994,7 +70994,7 @@
    "verdict": "REVIEW",
    "score": 0.9942,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT90KFS9B2QWNDDRN913:BANNER:1",
@@ -71028,7 +71028,7 @@
    "verdict": "OK",
    "score": 0.9959,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT90KFS9B2QWNDDRN913:BANNER:2",
@@ -71062,7 +71062,7 @@
    "verdict": "OK",
    "score": 0.9958,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT90KFS9B2QWNDDRN913:BANNER:3",
@@ -71096,7 +71096,7 @@
    "verdict": "OK",
    "score": 0.9872,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZT90KFS9B2QWNDDRN913:BANNER:4",
@@ -71130,7 +71130,7 @@
    "verdict": "OK",
    "score": 0.9698,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTA0J228NQ4NP41GM14F:BANNER:1",
@@ -71164,7 +71164,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTB44ZKZF1JXWMBZHS9Y:BANNER:1",
@@ -71198,7 +71198,7 @@
    "verdict": "OK",
    "score": 0.9857,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTB44ZKZF1JXWMBZHS9Y:BANNER:2",
@@ -71232,7 +71232,7 @@
    "verdict": "OK",
    "score": 0.9594,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTC8A6MX6VFV73PFY6VW:BANNER:1",
@@ -71266,7 +71266,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTD4D2Y1ZB8VEG92ZPCS:BANNER:1",
@@ -71300,7 +71300,7 @@
    "verdict": "OK",
    "score": 0.98,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTD4D2Y1ZB8VEG92ZPCS:BANNER:2",
@@ -71334,7 +71334,7 @@
    "verdict": "OK",
    "score": 0.9795,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTD4D2Y1ZB8VEG92ZPCS:BANNER:3",
@@ -71368,7 +71368,7 @@
    "verdict": "OK",
    "score": 0.9806,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTD4D2Y1ZB8VEG92ZPCS:BANNER:4",
@@ -71402,7 +71402,7 @@
    "verdict": "OK",
    "score": 0.9918,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTEMBXA82AHE7XGPWJF0:BANNER:1",
@@ -71436,7 +71436,7 @@
    "verdict": "OK",
    "score": 0.9096,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTEMBXA82AHE7XGPWJF0:CAROUSEL:1",
@@ -71470,7 +71470,7 @@
    "verdict": "OK",
    "score": 0.992,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTFHPMBXKG6JPZK6H1A9:BANNER:1",
@@ -71504,7 +71504,7 @@
    "verdict": "OK",
    "score": 0.9935,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTFHPMBXKG6JPZK6H1A9:CAROUSEL:1",
@@ -71538,7 +71538,7 @@
    "verdict": "OK",
    "score": 0.9919,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTGV25TQ4SS1KTNBXQ0Z:BANNER:1",
@@ -71572,7 +71572,7 @@
    "verdict": "OK",
    "score": 0.9905,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTHMAV216CM1T8TF4WZP:BANNER:1",
@@ -71606,7 +71606,7 @@
    "verdict": "OK",
    "score": 0.9711,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTHMAV216CM1T8TF4WZP:BANNER:2",
@@ -71640,7 +71640,7 @@
    "verdict": "OK",
    "score": 0.9869,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTJDMPH9FX0DJ0VPJA7J:BANNER:1",
@@ -71674,7 +71674,7 @@
    "verdict": "STRADDLE",
    "score": 0.8846,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTJDMPH9FX0DJ0VPJA7J:BANNER:2",
@@ -71708,7 +71708,7 @@
    "verdict": "STRADDLE",
    "score": 0.7402,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTJDMPH9FX0DJ0VPJA7J:CAROUSEL:1",
@@ -71742,7 +71742,7 @@
    "verdict": "OK",
    "score": 0.9754,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTK50HKNVYAF7XDPCWRA:BANNER:1",
@@ -71776,7 +71776,7 @@
    "verdict": "OK",
    "score": 0.9513,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTK50HKNVYAF7XDPCWRA:BANNER:2",
@@ -71810,7 +71810,7 @@
    "verdict": "OK",
    "score": 0.9903,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTK50HKNVYAF7XDPCWRA:CAROUSEL:1",
@@ -71844,7 +71844,7 @@
    "verdict": "OK",
    "score": 0.989,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTM5EADFEBR16N14K26K:CAROUSEL:1",
@@ -71878,7 +71878,7 @@
    "verdict": "OK",
    "score": 0.9869,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTNG0GJ3EM73CY1V7Q71:CAROUSEL:1",
@@ -71912,7 +71912,7 @@
    "verdict": "OK",
    "score": 0.9822,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTPG6X32TMX6Z4D2EMHT:CAROUSEL:1",
@@ -71946,7 +71946,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTQ87GEKW0BM7GNBXGFM:BANNER:1",
@@ -71980,7 +71980,7 @@
    "verdict": "OK",
    "score": 0.9785,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTQ87GEKW0BM7GNBXGFM:BANNER:2",
@@ -72014,7 +72014,7 @@
    "verdict": "OK",
    "score": 0.9937,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTQ87GEKW0BM7GNBXGFM:BANNER:3",
@@ -72048,7 +72048,7 @@
    "verdict": "OK",
    "score": 0.9972,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTQ87GEKW0BM7GNBXGFM:BANNER:4",
@@ -72082,7 +72082,7 @@
    "verdict": "OK",
    "score": 0.9196,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTQ87GEKW0BM7GNBXGFM:CAROUSEL:1",
@@ -72116,7 +72116,7 @@
    "verdict": "OK",
    "score": 0.9781,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTR3J27DWT4D2HDXKXC4:BANNER:1",
@@ -72150,7 +72150,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTR3J27DWT4D2HDXKXC4:BANNER:2",
@@ -72184,7 +72184,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTS4QG7650SHZN2VX3WF:BANNER:1",
@@ -72218,7 +72218,7 @@
    "verdict": "OK",
    "score": 0.9124,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTS4QG7650SHZN2VX3WF:BANNER:2",
@@ -72252,7 +72252,7 @@
    "verdict": "OK",
    "score": 0.9815,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTS4QG7650SHZN2VX3WF:BANNER:3",
@@ -72286,7 +72286,7 @@
    "verdict": "REVIEW",
    "score": 0.9593,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTS4QG7650SHZN2VX3WF:BANNER:4",
@@ -72320,7 +72320,7 @@
    "verdict": "REVIEW",
    "score": 0.9406,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTT4ZJEZ6K3B4K7AMGRB:CAROUSEL:1",
@@ -72354,7 +72354,7 @@
    "verdict": "OK",
    "score": 0.9347,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTV4PYVQAVW20SY4QSYR:CAROUSEL:1",
@@ -72388,7 +72388,7 @@
    "verdict": "OK",
    "score": 0.9837,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTVTNB3KB7MCSD7PKQZK:BANNER:1",
@@ -72422,7 +72422,7 @@
    "verdict": "OK",
    "score": 0.9918,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTWM1T0QZ9QPFJF1EKGN:BANNER:1",
@@ -72456,7 +72456,7 @@
    "verdict": "OK",
    "score": 0.9775,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTWM1T0QZ9QPFJF1EKGN:BANNER:2",
@@ -72490,7 +72490,7 @@
    "verdict": "OK",
    "score": 0.9746,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTXBCR8TYSHT3PVPCJMT:BANNER:1",
@@ -72524,7 +72524,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTYB12XMV6Y0KM89VTXC:BANNER:1",
@@ -72558,7 +72558,7 @@
    "verdict": "OK",
    "score": 0.9778,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZTZ4B615Z3NC8N51PXQ8:BANNER:1",
@@ -72592,7 +72592,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV00ZBBJF24SJG0TKM3P:BANNER:1",
@@ -72626,7 +72626,7 @@
    "verdict": "OK",
    "score": 0.9964,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV0R8DAFDQK2V1PZYVMZ:BANNER:1",
@@ -72660,7 +72660,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV1MJMXH5S6GZEJVJ6WZ:BANNER:1",
@@ -72694,7 +72694,7 @@
    "verdict": "OK",
    "score": 0.9122,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV2C246XBEGE5FQ6CWJV:BANNER:1",
@@ -72728,7 +72728,7 @@
    "verdict": "OK",
    "score": 0.9996,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV387067KDM516HZBAZ6:BANNER:1",
@@ -72762,7 +72762,7 @@
    "verdict": "OK",
    "score": 0.9734,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV387067KDM516HZBAZ6:BANNER:2",
@@ -72796,7 +72796,7 @@
    "verdict": "OK",
    "score": 0.9555,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV387067KDM516HZBAZ6:BANNER:3",
@@ -72830,7 +72830,7 @@
    "verdict": "OK",
    "score": 0.9766,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV387067KDM516HZBAZ6:BANNER:4",
@@ -72864,7 +72864,7 @@
    "verdict": "OK",
    "score": 0.9647,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV4488E2W9YXVTE59WQ0:BANNER:1",
@@ -72898,7 +72898,7 @@
    "verdict": "OK",
    "score": 0.9908,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV506AM3D0866K2NXHQ8:BANNER:1",
@@ -72932,7 +72932,7 @@
    "verdict": "OK",
    "score": 0.9628,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV506AM3D0866K2NXHQ8:BANNER:2",
@@ -72966,7 +72966,7 @@
    "verdict": "OK",
    "score": 0.9632,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV5WJRV4NBQTB7B4V4YF:BANNER:1",
@@ -73000,7 +73000,7 @@
    "verdict": "OK",
    "score": 0.996,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV5WJRV4NBQTB7B4V4YF:BANNER:2",
@@ -73034,7 +73034,7 @@
    "verdict": "OK",
    "score": 0.9814,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV5WJRV4NBQTB7B4V4YF:BANNER:3",
@@ -73068,7 +73068,7 @@
    "verdict": "OK",
    "score": 0.9805,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV6RHPVET1QN53R1FZS7:BANNER:1",
@@ -73102,7 +73102,7 @@
    "verdict": "OK",
    "score": 0.9551,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV6RHPVET1QN53R1FZS7:BANNER:2",
@@ -73136,7 +73136,7 @@
    "verdict": "OK",
    "score": 0.985,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV6RHPVET1QN53R1FZS7:BANNER:3",
@@ -73170,7 +73170,7 @@
    "verdict": "OK",
    "score": 0.9955,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV6RHPVET1QN53R1FZS7:CAROUSEL:1",
@@ -73204,7 +73204,7 @@
    "verdict": "OK",
    "score": 0.9767,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV8FB1CY2BZGDAZ6SRP6:BANNER:1",
@@ -73238,7 +73238,7 @@
    "verdict": "OK",
    "score": 0.9893,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV8FB1CY2BZGDAZ6SRP6:BANNER:2",
@@ -73272,7 +73272,7 @@
    "verdict": "OK",
    "score": 0.9017,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV8FB1CY2BZGDAZ6SRP6:BANNER:3",
@@ -73306,7 +73306,7 @@
    "verdict": "OK",
    "score": 0.98,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV8FB1CY2BZGDAZ6SRP6:BANNER:4",
@@ -73340,7 +73340,7 @@
    "verdict": "OK",
    "score": 0.9164,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV8FB1CY2BZGDAZ6SRP6:BANNER:5",
@@ -73374,7 +73374,7 @@
    "verdict": "OK",
    "score": 0.9656,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV8FB1CY2BZGDAZ6SRP6:BANNER:6",
@@ -73408,7 +73408,7 @@
    "verdict": "OK",
    "score": 0.9437,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV98FQQMREXKHB9ZVRZW:BANNER:1",
@@ -73442,7 +73442,7 @@
    "verdict": "OUTSIDE",
    "score": 0.3529,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV98FQQMREXKHB9ZVRZW:CAROUSEL:1",
@@ -73476,7 +73476,7 @@
    "verdict": "OK",
    "score": 0.9744,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZV9Z4S50DHYEPBWJHPC3:CAROUSEL:1",
@@ -73510,7 +73510,7 @@
    "verdict": "OK",
    "score": 0.9745,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVCVYDXMAKSP6GXYT7DT:BANNER:1",
@@ -73544,7 +73544,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVCVYDXMAKSP6GXYT7DT:BANNER:2",
@@ -73578,7 +73578,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVDRAMHA265BJ0ZNX9S5:BANNER:1",
@@ -73612,7 +73612,7 @@
    "verdict": "OK",
    "score": 0.9794,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVDRAMHA265BJ0ZNX9S5:BANNER:2",
@@ -73646,7 +73646,7 @@
    "verdict": "OK",
    "score": 0.9932,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVDRAMHA265BJ0ZNX9S5:BANNER:3",
@@ -73680,7 +73680,7 @@
    "verdict": "OK",
    "score": 0.9663,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVDRAMHA265BJ0ZNX9S5:BANNER:4",
@@ -73714,7 +73714,7 @@
    "verdict": "OK",
    "score": 0.9324,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVFYTKRGWRSP3JD1QEHB:BANNER:1",
@@ -73748,7 +73748,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVFYTKRGWRSP3JD1QEHB:BANNER:2",
@@ -73782,7 +73782,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVGRASFWWB1VAPFHJ77N:BANNER:1",
@@ -73816,7 +73816,7 @@
    "verdict": "OK",
    "score": 0.9615,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVGRASFWWB1VAPFHJ77N:BANNER:2",
@@ -73850,7 +73850,7 @@
    "verdict": "OK",
    "score": 0.9601,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVGRASFWWB1VAPFHJ77N:BANNER:3",
@@ -73884,7 +73884,7 @@
    "verdict": "OK",
    "score": 0.9614,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVGRASFWWB1VAPFHJ77N:BANNER:4",
@@ -73918,7 +73918,7 @@
    "verdict": "OK",
    "score": 0.9314,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVHMHAXZNFY1PGZRXG0P:CAROUSEL:1",
@@ -73952,7 +73952,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVJCJKGWBZ5PEKZR6K5N:CAROUSEL:1",
@@ -73986,7 +73986,7 @@
    "verdict": "OK",
    "score": 0.9358,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVK5S2D8HWDZ7QZ29H9H:BANNER:1",
@@ -74020,7 +74020,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVM0CB6XEV00BP66S4NN:BANNER:1",
@@ -74054,7 +74054,7 @@
    "verdict": "OK",
    "score": 0.9895,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVM0CB6XEV00BP66S4NN:CAROUSEL:1",
@@ -74088,7 +74088,7 @@
    "verdict": "REVIEW",
    "score": 0.9807,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVMW7TDAGTRRZXDRG407:BANNER:1",
@@ -74122,7 +74122,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVMW7TDAGTRRZXDRG407:CAROUSEL:1",
@@ -74156,7 +74156,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVNM7Y7D3EMQ25AXBH7M:BANNER:1",
@@ -74190,7 +74190,7 @@
    "verdict": "OK",
    "score": 0.899,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVNM7Y7D3EMQ25AXBH7M:CAROUSEL:1",
@@ -74224,7 +74224,7 @@
    "verdict": "OK",
    "score": 0.9906,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVPGM46KFZG5ANXVAA7V:BANNER:1",
@@ -74258,7 +74258,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVPGM46KFZG5ANXVAA7V:CAROUSEL:1",
@@ -74292,7 +74292,7 @@
    "verdict": "OK",
    "score": 0.9639,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:1",
@@ -74326,7 +74326,7 @@
    "verdict": "OK",
    "score": 0.986,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:2",
@@ -74360,7 +74360,7 @@
    "verdict": "OK",
    "score": 0.9783,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:3",
@@ -74394,7 +74394,7 @@
    "verdict": "OK",
    "score": 0.9471,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:4",
@@ -74428,7 +74428,7 @@
    "verdict": "OK",
    "score": 0.9371,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:5",
@@ -74462,7 +74462,7 @@
    "verdict": "OK",
    "score": 0.9525,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:6",
@@ -74496,7 +74496,7 @@
    "verdict": "OK",
    "score": 0.9681,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:7",
@@ -74530,7 +74530,7 @@
    "verdict": "OK",
    "score": 0.9867,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:8",
@@ -74564,7 +74564,7 @@
    "verdict": "OK",
    "score": 0.9752,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:BANNER:9",
@@ -74598,7 +74598,7 @@
    "verdict": "OK",
    "score": 0.9937,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVQC11DRKTGTXGJ1N9E2:CAROUSEL:1",
@@ -74632,7 +74632,7 @@
    "verdict": "OK",
    "score": 0.9933,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVVCXVB5ADQC28FRQQHQ:BANNER:1",
@@ -74666,7 +74666,7 @@
    "verdict": "REVIEW",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVWB9832VD2H4V15VEXQ:BANNER:1",
@@ -74700,7 +74700,7 @@
    "verdict": "OK",
    "score": 0.9719,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVWB9832VD2H4V15VEXQ:CAROUSEL:1",
@@ -74734,7 +74734,7 @@
    "verdict": "REVIEW",
    "score": 0.5876,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVX3GPXMAP6YH6MY7F4H:CAROUSEL:1",
@@ -74768,7 +74768,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVXZKVT9332KMH0M3CH6:CAROUSEL:1",
@@ -74802,7 +74802,7 @@
    "verdict": "OK",
    "score": 0.9982,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVYZP99SBX8GT5JKE7DR:BANNER:1",
@@ -74836,7 +74836,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVZW7ZPVATQ4FRN75KPB:BANNER:1",
@@ -74870,7 +74870,7 @@
    "verdict": "OK",
    "score": 0.9768,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZVZW7ZPVATQ4FRN75KPB:CAROUSEL:1",
@@ -74904,7 +74904,7 @@
    "verdict": "OK",
    "score": 0.9641,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW0QQH57M8N0FNF6QKYN:CAROUSEL:1",
@@ -74938,7 +74938,7 @@
    "verdict": "OK",
    "score": 0.9848,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW1MB7YF2NWDCDSP0JPD:CAROUSEL:1",
@@ -74972,7 +74972,7 @@
    "verdict": "OK",
    "score": 0.9736,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW2WSM6C720PTTMMSZ6P:BANNER:1",
@@ -75006,7 +75006,7 @@
    "verdict": "OK",
    "score": 0.7607,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW4230XCVAGSKYJ738R6:BANNER:1",
@@ -75040,7 +75040,7 @@
    "verdict": "REVIEW",
    "score": 0.609,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW5422C2MMGK6NW1YGP0:BANNER:1",
@@ -75074,7 +75074,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW63EEPQBXMX19BEKA4H:BANNER:1",
@@ -75108,7 +75108,7 @@
    "verdict": "OK",
    "score": 0.9825,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW63EEPQBXMX19BEKA4H:BANNER:2",
@@ -75142,7 +75142,7 @@
    "verdict": "OK",
    "score": 0.9686,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW63EEPQBXMX19BEKA4H:BANNER:3",
@@ -75176,7 +75176,7 @@
    "verdict": "OK",
    "score": 0.9832,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW63EEPQBXMX19BEKA4H:BANNER:4",
@@ -75210,7 +75210,7 @@
    "verdict": "OK",
    "score": 0.9752,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW741PZN8RJMWDMFT5N9:BANNER:1",
@@ -75244,7 +75244,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW804M3AZ7PS1S6X02NW:BANNER:1",
@@ -75278,7 +75278,7 @@
    "verdict": "OK",
    "score": 0.972,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW804M3AZ7PS1S6X02NW:BANNER:2",
@@ -75312,7 +75312,7 @@
    "verdict": "OK",
    "score": 0.9861,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW804M3AZ7PS1S6X02NW:BANNER:3",
@@ -75346,7 +75346,7 @@
    "verdict": "OK",
    "score": 0.974,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW804M3AZ7PS1S6X02NW:BANNER:4",
@@ -75380,7 +75380,7 @@
    "verdict": "OK",
    "score": 0.9707,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW8RGSY56VDMVYMETR19:BANNER:1",
@@ -75414,7 +75414,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW8RGSY56VDMVYMETR19:BANNER:2",
@@ -75448,7 +75448,7 @@
    "verdict": "OK",
    "score": 0.9863,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW8RGSY56VDMVYMETR19:BANNER:3",
@@ -75482,7 +75482,7 @@
    "verdict": "OK",
    "score": 0.9734,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW9MQ51BSPQ9H35GQD9G:BANNER:1",
@@ -75516,7 +75516,7 @@
    "verdict": "OK",
    "score": 0.9726,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW9MQ51BSPQ9H35GQD9G:BANNER:2",
@@ -75550,7 +75550,7 @@
    "verdict": "OK",
    "score": 0.9555,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW9MQ51BSPQ9H35GQD9G:BANNER:3",
@@ -75584,7 +75584,7 @@
    "verdict": "OK",
    "score": 0.8921,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW9MQ51BSPQ9H35GQD9G:BANNER:4",
@@ -75618,7 +75618,7 @@
    "verdict": "OK",
    "score": 0.9112,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8GWZW9MQ51BSPQ9H35GQD9G:BANNER:5",
@@ -75652,7 +75652,7 @@
    "verdict": "OK",
    "score": 0.9513,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DP8VS8A0HJW8X1R7CR9T:BANNER:1",
@@ -75686,7 +75686,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DP8VS8A0HJW8X1R7CR9T:CAROUSEL:1",
@@ -75720,7 +75720,7 @@
    "verdict": "REVIEW",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DP9MB0KP51S556D4MWR7:BANNER:1",
@@ -75754,7 +75754,7 @@
    "verdict": "OK",
    "score": 0.9961,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DP9MB0KP51S556D4MWR7:CAROUSEL:1",
@@ -75788,7 +75788,7 @@
    "verdict": "OK",
    "score": 0.9818,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPAABB62D8TVBYTK181Y:BANNER:1",
@@ -75822,7 +75822,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPB2Y1M6NKKDETWTG3MB:BANNER:1",
@@ -75856,7 +75856,7 @@
    "verdict": "OK",
    "score": 0.8086,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPB2Y1M6NKKDETWTG3MB:BANNER:2",
@@ -75890,7 +75890,7 @@
    "verdict": "OK",
    "score": 0.9725,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPC068GY8CVV9Y93PFDC:BANNER:1",
@@ -75924,7 +75924,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPCW03BVPX16CHYAHZ07:BANNER:1",
@@ -75958,7 +75958,7 @@
    "verdict": "OK",
    "score": 0.9942,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPCW03BVPX16CHYAHZ07:CAROUSEL:1",
@@ -75992,7 +75992,7 @@
    "verdict": "OK",
    "score": 0.9073,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPDWBG6S6X4JX9A1077D:BANNER:1",
@@ -76026,7 +76026,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPDWBG6S6X4JX9A1077D:CAROUSEL:1",
@@ -76060,7 +76060,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPET5QEW0DBJ86X0V3GB:BANNER:1",
@@ -76094,7 +76094,7 @@
    "verdict": "OK",
    "score": 0.9801,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPET5QEW0DBJ86X0V3GB:BANNER:2",
@@ -76128,7 +76128,7 @@
    "verdict": "OK",
    "score": 0.8691,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPET5QEW0DBJ86X0V3GB:CAROUSEL:1",
@@ -76162,7 +76162,7 @@
    "verdict": "OK",
    "score": 0.995,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPFJH1BTR8ZX7KT6HT4H:BANNER:1",
@@ -76196,7 +76196,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPGBFE2D3CT7GD0RCB93:BANNER:1",
@@ -76230,7 +76230,7 @@
    "verdict": "OK",
    "score": 0.9659,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPGBFE2D3CT7GD0RCB93:BANNER:2",
@@ -76264,7 +76264,7 @@
    "verdict": "OK",
    "score": 0.942,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPGBFE2D3CT7GD0RCB93:CAROUSEL:1",
@@ -76298,7 +76298,7 @@
    "verdict": "OK",
    "score": 0.9791,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPH2RR5Q4XWECMS13VSR:CAROUSEL:1",
@@ -76332,7 +76332,7 @@
    "verdict": "OK",
    "score": 0.983,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPHWCRBKPAMMDXA3RBS2:CAROUSEL:1",
@@ -76366,7 +76366,7 @@
    "verdict": "OK",
    "score": 0.9781,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPJMY1G71MRR5929CPHH:BANNER:1",
@@ -76400,7 +76400,7 @@
    "verdict": "OK",
    "score": 0.9855,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:1",
@@ -76434,7 +76434,7 @@
    "verdict": "OK",
    "score": 0.9951,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:2",
@@ -76468,7 +76468,7 @@
    "verdict": "OK",
    "score": 0.9468,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:3",
@@ -76502,7 +76502,7 @@
    "verdict": "OK",
    "score": 0.8765,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:4",
@@ -76536,7 +76536,7 @@
    "verdict": "OK",
    "score": 0.8333,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:5",
@@ -76570,7 +76570,7 @@
    "verdict": "OK",
    "score": 0.8912,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:6",
@@ -76604,7 +76604,7 @@
    "verdict": "OK",
    "score": 0.9286,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:7",
@@ -76638,7 +76638,7 @@
    "verdict": "OK",
    "score": 0.8938,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:8",
@@ -76672,7 +76672,7 @@
    "verdict": "OK",
    "score": 0.9335,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8H0DPKD7HJF6WYJH9SDHNS1:BANNER:9",
@@ -76706,7 +76706,7 @@
    "verdict": "REVIEW",
    "score": 0.8773,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7KTJ3DW1S32KKDBB6JD:CAROUSEL:1",
@@ -76740,7 +76740,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7MSWVKR1Y67HGV7VPY1:BANNER:1",
@@ -76774,7 +76774,7 @@
    "verdict": "OK",
    "score": 0.9981,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7MSWVKR1Y67HGV7VPY1:CAROUSEL:1",
@@ -76808,7 +76808,7 @@
    "verdict": "OK",
    "score": 0.9877,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7NMHAAGGRY7QKE9B2P8:CAROUSEL:1",
@@ -76842,7 +76842,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7PJG2A53R63MWMYVMF7:CAROUSEL:1",
@@ -76876,7 +76876,7 @@
    "verdict": "OK",
    "score": 0.9738,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7QC178W0Z5MHHPZ1A7Q:CAROUSEL:1",
@@ -76910,7 +76910,7 @@
    "verdict": "OK",
    "score": 0.968,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7R42DEGDKCE3RFQJ2Z6:CAROUSEL:1",
@@ -76944,7 +76944,7 @@
    "verdict": "OK",
    "score": 0.958,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7RWD0TFBGVHZ08CRVTJ:CAROUSEL:1",
@@ -76978,7 +76978,7 @@
    "verdict": "OK",
    "score": 0.9726,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7V5PMHSBM7MMMSANM08:CAROUSEL:1",
@@ -77012,7 +77012,7 @@
    "verdict": "OK",
    "score": 0.9717,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7W2JPXAC2PAQZH2ATR9:CAROUSEL:1",
@@ -77046,7 +77046,7 @@
    "verdict": "OK",
    "score": 0.9801,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7WRNSFXMYNNPZB7DHTD:CAROUSEL:1",
@@ -77080,7 +77080,7 @@
    "verdict": "OK",
    "score": 0.9993,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7XSVRBCW3WSB20Y8KMR:CAROUSEL:1",
@@ -77114,7 +77114,7 @@
    "verdict": "OK",
    "score": 0.9981,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7YBEX2P8G6ZEP3EYW6S:CAROUSEL:1",
@@ -77148,7 +77148,7 @@
    "verdict": "OK",
    "score": 0.9848,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7Z4Z4HX8VSVKA2EHD5Z:BANNER:1",
@@ -77182,7 +77182,7 @@
    "verdict": "OK",
    "score": 0.9995,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7Z4Z4HX8VSVKA2EHD5Z:CAROUSEL:1",
@@ -77216,7 +77216,7 @@
    "verdict": "OK",
    "score": 0.991,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7ZPK38V3A2PKWED5DFP:BANNER:1",
@@ -77250,7 +77250,7 @@
    "verdict": "OK",
    "score": 0.9793,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7ZPK38V3A2PKWED5DFP:BANNER:2",
@@ -77284,7 +77284,7 @@
    "verdict": "REVIEW",
    "score": 0.9906,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ7ZPK38V3A2PKWED5DFP:CAROUSEL:1",
@@ -77318,7 +77318,7 @@
    "verdict": "OK",
    "score": 0.9991,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ80D0ZG5F3W28VVR6E6G:BANNER:1",
@@ -77352,7 +77352,7 @@
    "verdict": "OK",
    "score": 0.9933,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ80D0ZG5F3W28VVR6E6G:CAROUSEL:1",
@@ -77386,7 +77386,7 @@
    "verdict": "OK",
    "score": 0.9929,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ8107VARFSPQ1EZMKAWG:BANNER:1",
@@ -77420,7 +77420,7 @@
    "verdict": "OK",
    "score": 0.3479,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ8107VARFSPQ1EZMKAWG:BANNER:2",
@@ -77454,7 +77454,7 @@
    "verdict": "REVIEW",
    "score": 0.5308,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ8107VARFSPQ1EZMKAWG:BANNER:3",
@@ -77488,7 +77488,7 @@
    "verdict": "OK",
    "score": 0.4413,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ8107VARFSPQ1EZMKAWG:CAROUSEL:1",
@@ -77522,7 +77522,7 @@
    "verdict": "OK",
    "score": 0.9966,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ81NA9WV93TPD6ZDA44J:BANNER:1",
@@ -77556,7 +77556,7 @@
    "verdict": "OK",
    "score": 0.9964,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ81NA9WV93TPD6ZDA44J:BANNER:2",
@@ -77590,7 +77590,7 @@
    "verdict": "OK",
    "score": 0.9979,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ81NA9WV93TPD6ZDA44J:BANNER:3",
@@ -77624,7 +77624,7 @@
    "verdict": "OK",
    "score": 0.9946,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:BANNER:1",
@@ -77658,7 +77658,7 @@
    "verdict": "OK",
    "score": 0.9431,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:BANNER:2",
@@ -77692,7 +77692,7 @@
    "verdict": "OK",
    "score": 0.9555,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:BANNER:3",
@@ -77726,7 +77726,7 @@
    "verdict": "OK",
    "score": 0.9618,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:BANNER:4",
@@ -77760,7 +77760,7 @@
    "verdict": "OK",
    "score": 0.9741,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:BANNER:5",
@@ -77794,7 +77794,7 @@
    "verdict": "OK",
    "score": 0.9689,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:BANNER:6",
@@ -77828,7 +77828,7 @@
    "verdict": "OK",
    "score": 0.9293,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:BANNER:7",
@@ -77862,7 +77862,7 @@
    "verdict": "OK",
    "score": 0.9673,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ82GHNVT793JM3497BD8:CAROUSEL:1",
@@ -77896,7 +77896,7 @@
    "verdict": "OK",
    "score": 0.9822,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ83GM4SMHA3F3WADHC4N:CAROUSEL:1",
@@ -77930,7 +77930,7 @@
    "verdict": "OK",
    "score": 0.9995,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HAQ84AWFN5DKAM4877JE2H:CAROUSEL:1",
@@ -77964,7 +77964,7 @@
    "verdict": "OK",
    "score": 0.9954,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0449T0XP1JGTB5XVPMF:BANNER:1",
@@ -77998,7 +77998,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK05C3HVY1E55QYMA5TYB:BANNER:1",
@@ -78032,7 +78032,7 @@
    "verdict": "OK",
    "score": 0.9917,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK05C3HVY1E55QYMA5TYB:BANNER:2",
@@ -78066,7 +78066,7 @@
    "verdict": "OK",
    "score": 0.9518,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK06GMJ5EBY2D8187AGD3:BANNER:1",
@@ -78100,7 +78100,7 @@
    "verdict": "OK",
    "score": 0.9598,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK077A5XMC4ZPTV1BYCTX:BANNER:1",
@@ -78134,7 +78134,7 @@
    "verdict": "OK",
    "score": 0.9833,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK077A5XMC4ZPTV1BYCTX:BANNER:2",
@@ -78168,7 +78168,7 @@
    "verdict": "REVIEW",
    "score": 0.9435,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK077A5XMC4ZPTV1BYCTX:BANNER:3",
@@ -78202,7 +78202,7 @@
    "verdict": "REVIEW",
    "score": 0.974,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK08CJE5F472BHPR3K92G:BANNER:1",
@@ -78236,7 +78236,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK09CY0T01GRWZGWFYKZS:BANNER:1",
@@ -78270,7 +78270,7 @@
    "verdict": "OK",
    "score": 0.9933,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0A8C109FS3M1ZH2YEMR:BANNER:1",
@@ -78304,7 +78304,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0B0G2F300KK0VKFXNMQ:BANNER:1",
@@ -78338,7 +78338,7 @@
    "verdict": "OK",
    "score": 0.9923,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0BNCT3GP30S11Q6233X:CAROUSEL:1",
@@ -78372,7 +78372,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0C7W86SVJ11NW9PHYXT:CAROUSEL:1",
@@ -78406,7 +78406,7 @@
    "verdict": "OK",
    "score": 0.9996,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0CZHKNYSNTASR1C8F6P:BANNER:1",
@@ -78440,7 +78440,7 @@
    "verdict": "REVIEW",
    "score": 0.6992,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0DHJBADJGTVDSM36X92:BANNER:1",
@@ -78474,7 +78474,7 @@
    "verdict": "REVIEW",
    "score": 0.9918,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0DHJBADJGTVDSM36X92:BANNER:2",
@@ -78508,7 +78508,7 @@
    "verdict": "REVIEW",
    "score": 0.9867,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0E7H92CGPHHC7H3R0PM:BANNER:1",
@@ -78542,7 +78542,7 @@
    "verdict": "OK",
    "score": 0.9893,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0EWYBJPBYX4KX9D94EF:BANNER:1",
@@ -78576,7 +78576,7 @@
    "verdict": "OK",
    "score": 0.9822,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0EWYBJPBYX4KX9D94EF:BANNER:2",
@@ -78610,7 +78610,7 @@
    "verdict": "OK",
    "score": 0.9869,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0EWYBJPBYX4KX9D94EF:BANNER:3",
@@ -78644,7 +78644,7 @@
    "verdict": "OK",
    "score": 0.9282,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0FKGZG4220JP48Q4M63:BANNER:1",
@@ -78678,7 +78678,7 @@
    "verdict": "OK",
    "score": 0.9993,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0GGAANQ6QRQ4TH6THW9:BANNER:1",
@@ -78712,7 +78712,7 @@
    "verdict": "OK",
    "score": 0.9166,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0GGAANQ6QRQ4TH6THW9:BANNER:2",
@@ -78746,7 +78746,7 @@
    "verdict": "OK",
    "score": 0.9786,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0GGAANQ6QRQ4TH6THW9:BANNER:3",
@@ -78780,7 +78780,7 @@
    "verdict": "OK",
    "score": 0.9866,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0H5ENPY9CT6BARJNAEJ:BANNER:1",
@@ -78814,7 +78814,7 @@
    "verdict": "OK",
    "score": 0.9973,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0HVRD2TWVF4RM41KCSK:BANNER:1",
@@ -78848,7 +78848,7 @@
    "verdict": "OK",
    "score": 0.9616,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0HVRD2TWVF4RM41KCSK:BANNER:2",
@@ -78882,7 +78882,7 @@
    "verdict": "OK",
    "score": 0.9632,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0HVRD2TWVF4RM41KCSK:BANNER:3",
@@ -78916,7 +78916,7 @@
    "verdict": "OK",
    "score": 0.976,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0HVRD2TWVF4RM41KCSK:BANNER:4",
@@ -78950,7 +78950,7 @@
    "verdict": "OK",
    "score": 0.9771,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0HVRD2TWVF4RM41KCSK:BANNER:5",
@@ -78984,7 +78984,7 @@
    "verdict": "OK",
    "score": 0.9898,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0JN6TNW7DYH83S492WC:CAROUSEL:1",
@@ -79018,7 +79018,7 @@
    "verdict": "OK",
    "score": 0.9997,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0KCPPVMXT7XHY403KPT:BANNER:1",
@@ -79052,7 +79052,7 @@
    "verdict": "OK",
    "score": 0.9909,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HHK0KCPPVMXT7XHY403KPT:CAROUSEL:1",
@@ -79086,7 +79086,7 @@
    "verdict": "OK",
    "score": 0.994,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HN0TAP2DYYTZRCXBH4DHRV:CAROUSEL:1",
@@ -79120,7 +79120,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HN0TGWJXERTX2P2WRGG6YX:CAROUSEL:1",
@@ -79154,7 +79154,7 @@
    "verdict": "OK",
    "score": 0.7975,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HN0TNW033YWSGVVHQP38GA:CAROUSEL:1",
@@ -79188,7 +79188,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HN0TQWK7BRW164B89MK4WN:BANNER:1",
@@ -79222,7 +79222,7 @@
    "verdict": "OK",
    "score": 0.9705,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HN0TQWK7BRW164B89MK4WN:CAROUSEL:1",
@@ -79256,7 +79256,7 @@
    "verdict": "OK",
    "score": 0.9994,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HN0V85VFDD1PSWN5BJPR2N:BANNER:1",
@@ -79290,7 +79290,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8HN0V90G6QJMSGPPPRAEM6R:BANNER:1",
@@ -79324,7 +79324,7 @@
    "verdict": "OK",
    "score": 0.9995,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J8G4R7QSTD0VCR1XGEH9RR:BANNER:1",
@@ -79358,7 +79358,7 @@
    "verdict": "OK",
    "score": 0.9791,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J8G4R7QSTD0VCR1XGEH9RR:BANNER:2",
@@ -79392,7 +79392,7 @@
    "verdict": "OK",
    "score": 0.8529,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J8G4R7QSTD0VCR1XGEH9RR:CAROUSEL:1",
@@ -79426,7 +79426,7 @@
    "verdict": "OK",
    "score": 0.9885,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J8NS2QK77RRHD9WG3QR7EC:BANNER:1",
@@ -79460,7 +79460,7 @@
    "verdict": "OK",
    "score": 0.9079,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J8NS2QK77RRHD9WG3QR7EC:CAROUSEL:1",
@@ -79494,7 +79494,7 @@
    "verdict": "OK",
    "score": 0.9999,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J8NT17ZFGFNT5GC568NNAC:BANNER:1",
@@ -79528,7 +79528,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:1",
@@ -79562,7 +79562,7 @@
    "verdict": "OK",
    "score": 0.9793,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:2",
@@ -79596,7 +79596,7 @@
    "verdict": "OK",
    "score": 0.9716,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:3",
@@ -79630,7 +79630,7 @@
    "verdict": "OK",
    "score": 0.9846,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:4",
@@ -79664,7 +79664,7 @@
    "verdict": "OK",
    "score": 0.9819,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:5",
@@ -79698,7 +79698,7 @@
    "verdict": "OK",
    "score": 0.9848,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:6",
@@ -79732,7 +79732,7 @@
    "verdict": "OK",
    "score": 0.9873,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:7",
@@ -79766,7 +79766,7 @@
    "verdict": "OK",
    "score": 0.9823,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J98NKPQRCC6C8P05RPFQDR:BANNER:8",
@@ -79800,7 +79800,7 @@
    "verdict": "OK",
    "score": 0.9647,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C36YXHMTD4QVJ2AV4QB5:BANNER:1",
@@ -79834,7 +79834,7 @@
    "verdict": "OK",
    "score": 0.9973,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C36YXHMTD4QVJ2AV4QB5:BANNER:2",
@@ -79868,7 +79868,7 @@
    "verdict": "OK",
    "score": 0.9918,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C36YXHMTD4QVJ2AV4QB5:BANNER:3",
@@ -79902,7 +79902,7 @@
    "verdict": "OK",
    "score": 0.9912,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C36YXHMTD4QVJ2AV4QB5:BANNER:4",
@@ -79936,7 +79936,7 @@
    "verdict": "REVIEW",
    "score": 0.9966,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:1",
@@ -79970,7 +79970,7 @@
    "verdict": "OK",
    "score": 0.9813,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:2",
@@ -80004,7 +80004,7 @@
    "verdict": "OK",
    "score": 0.9069,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:3",
@@ -80038,7 +80038,7 @@
    "verdict": "OK",
    "score": 0.99,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:4",
@@ -80072,7 +80072,7 @@
    "verdict": "OK",
    "score": 0.9912,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:5",
@@ -80106,7 +80106,7 @@
    "verdict": "OK",
    "score": 0.9949,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:6",
@@ -80140,7 +80140,7 @@
    "verdict": "OK",
    "score": 0.9356,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:7",
@@ -80174,7 +80174,7 @@
    "verdict": "OK",
    "score": 0.9738,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:8",
@@ -80208,7 +80208,7 @@
    "verdict": "OK",
    "score": 0.9606,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9C78NK7MSG9DT4SJX30BP:BANNER:9",
@@ -80242,7 +80242,7 @@
    "verdict": "OK",
    "score": 0.952,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9D5YBKQP1PDQX4GWMKTDW:BANNER:1",
@@ -80276,7 +80276,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9F5PR6NN3Z1BEF2594YDB:BANNER:1",
@@ -80310,7 +80310,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9F5PR6NN3Z1BEF2594YDB:BANNER:2",
@@ -80344,7 +80344,7 @@
    "verdict": "OK",
    "score": 0.9968,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9H3Y5VVGY1DP3PGRDET4Y:BANNER:1",
@@ -80378,7 +80378,7 @@
    "verdict": "OK",
    "score": 0.9918,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9H3Y5VVGY1DP3PGRDET4Y:BANNER:2",
@@ -80412,7 +80412,7 @@
    "verdict": "OK",
    "score": 0.9748,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9H3Y5VVGY1DP3PGRDET4Y:BANNER:3",
@@ -80446,7 +80446,7 @@
    "verdict": "OK",
    "score": 0.9807,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9H3Y5VVGY1DP3PGRDET4Y:CAROUSEL:1",
@@ -80480,7 +80480,7 @@
    "verdict": "REVIEW",
    "score": 0.833,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9JKREC11C6PNAWP3J75RD:BANNER:1",
@@ -80514,7 +80514,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9QWJVRYYMYGFYXVPVBTGZ:BANNER:1",
@@ -80548,7 +80548,7 @@
    "verdict": "OK",
    "score": 0.9893,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RRAXY9ESA2XDMXZMPTRY:BANNER:1",
@@ -80582,7 +80582,7 @@
    "verdict": "OK",
    "score": 0.994,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RRAXY9ESA2XDMXZMPTRY:BANNER:2",
@@ -80616,7 +80616,7 @@
    "verdict": "OK",
    "score": 0.9618,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RRAXY9ESA2XDMXZMPTRY:BANNER:3",
@@ -80650,7 +80650,7 @@
    "verdict": "OK",
    "score": 0.9588,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RRAXY9ESA2XDMXZMPTRY:BANNER:4",
@@ -80684,7 +80684,7 @@
    "verdict": "OK",
    "score": 0.9732,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RRAXY9ESA2XDMXZMPTRY:BANNER:5",
@@ -80718,7 +80718,7 @@
    "verdict": "OK",
    "score": 0.9885,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RRAXY9ESA2XDMXZMPTRY:BANNER:6",
@@ -80752,7 +80752,7 @@
    "verdict": "OK",
    "score": 0.9904,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RSQ50H8W8YD28QGAD2FK:BANNER:1",
@@ -80786,7 +80786,7 @@
    "verdict": "OK",
    "score": 0.9179,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RSQ50H8W8YD28QGAD2FK:BANNER:2",
@@ -80820,7 +80820,7 @@
    "verdict": "OK",
    "score": 0.9859,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RSQ50H8W8YD28QGAD2FK:BANNER:3",
@@ -80854,7 +80854,7 @@
    "verdict": "OK",
    "score": 0.9781,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RSQ50H8W8YD28QGAD2FK:BANNER:4",
@@ -80888,7 +80888,7 @@
    "verdict": "OK",
    "score": 0.9559,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9RSQ50H8W8YD28QGAD2FK:CAROUSEL:1",
@@ -80922,7 +80922,7 @@
    "verdict": "OK",
    "score": 0.9764,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9TGJWXRDVPKNMG6GQ29V5:BANNER:1",
@@ -80956,7 +80956,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9VEG9TTKE281Y4EM5VEVJ:BANNER:1",
@@ -80990,7 +80990,7 @@
    "verdict": "OK",
    "score": 0.985,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9VEG9TTKE281Y4EM5VEVJ:BANNER:2",
@@ -81024,7 +81024,7 @@
    "verdict": "OK",
    "score": 0.9741,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9VEG9TTKE281Y4EM5VEVJ:BANNER:3",
@@ -81058,7 +81058,7 @@
    "verdict": "OK",
    "score": 0.962,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9VEG9TTKE281Y4EM5VEVJ:BANNER:4",
@@ -81092,7 +81092,7 @@
    "verdict": "REVIEW",
    "score": 0.9919,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9VEG9TTKE281Y4EM5VEVJ:CAROUSEL:1",
@@ -81126,7 +81126,7 @@
    "verdict": "OK",
    "score": 0.9244,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9VJM9K3FCG04HNXAR2KWA:BANNER:1",
@@ -81160,7 +81160,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9Z28VKQ7CZXZB49Z9Z5T8:BANNER:1",
@@ -81194,7 +81194,7 @@
    "verdict": "OK",
    "score": 0.9943,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9Z28VKQ7CZXZB49Z9Z5T8:BANNER:2",
@@ -81228,7 +81228,7 @@
    "verdict": "OK",
    "score": 0.9609,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9Z28VKQ7CZXZB49Z9Z5T8:CAROUSEL:1",
@@ -81262,7 +81262,7 @@
    "verdict": "OK",
    "score": 0.9962,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9Z8ZEA44ZXGNPPQZX9831:CAROUSEL:1",
@@ -81296,7 +81296,7 @@
    "verdict": "OK",
    "score": 1.0,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9ZDQ8WSXT13B347Y96EPF:BANNER:1",
@@ -81330,7 +81330,7 @@
    "verdict": "OK",
    "score": 0.9911,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9ZDQ8WSXT13B347Y96EPF:BANNER:2",
@@ -81364,7 +81364,7 @@
    "verdict": "OK",
    "score": 0.9921,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9ZDQ8WSXT13B347Y96EPF:BANNER:3",
@@ -81398,7 +81398,7 @@
    "verdict": "OK",
    "score": 0.9944,
    "samsung": true,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8J9ZDQ8WSXT13B347Y96EPF:BANNER:4",
@@ -81432,7 +81432,7 @@
    "verdict": "OK",
    "score": 0.9621,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl:2026-11-28:01M8JA2BS8R2YEN03KP30D76R8:CAROUSEL:1",
@@ -81466,7 +81466,7 @@
    "verdict": "OK",
    "score": 0.9997,
    "samsung": false,
-   "evaluated_at": "2026-11-29T14:09:08+09:00"
+   "evaluated_at": "2026-11-30T02:41:01+09:00"
   },
   {
    "record_id": "atfl-summary:2026-11-28:morning",
