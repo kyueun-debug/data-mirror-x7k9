@@ -1,8 +1,8 @@
 {
  "project_key": "homeshare_uncollect",
- "generated_at_kst": "2026-11-30T08:15:03+09:00",
+ "generated_at_kst": "2026-11-30T09:15:04+09:00",
  "window_days": 14,
- "row_count": 134,
+ "row_count": 135,
  "rows": [
   {
    "record_id": "uncollect-summary:2026-11-17:afternoon",
@@ -4291,6 +4291,38 @@
    "collected_carousel_count": 5,
    "home_url": "https://kurve-imgs.s3.ap-northeast-2.amazonaws.com/home-share/2026/11/28/03/ad6a07bd-860a-45c9-af6e-e07a37eb0048local.png",
    "evaluated_at": "2026-11-29T09:05:49.738310+09:00"
+  },
+  {
+   "record_id": "uncollect-summary:2026-11-29:morning",
+   "record_type": "uncollect_summary",
+   "schema_version": "1.0",
+   "run_id": "uncollect:2026-11-29:morning",
+   "curr_date": "2026-11-29",
+   "run_group": "morning",
+   "regions": "CHINA,CIS,JAPAN,KOREA,SEAO,SWA",
+   "run_status": "success",
+   "target_count": 62,
+   "changed_count": 30,
+   "checked_count": 29,
+   "suspect_count": 0,
+   "suspect_all_count": 7,
+   "started_at": "2026-11-30T09:02:57.517825+09:00",
+   "completed_at": "2026-11-30T09:05:08.541878+09:00",
+   "error_message": null,
+   "region": null,
+   "retailer_id": null,
+   "device": null,
+   "missing_count": null,
+   "missing_banner_count": null,
+   "missing_carousel_count": null,
+   "missing_texts": null,
+   "matched_count": null,
+   "ai_count": null,
+   "collected_count": null,
+   "collected_banner_count": null,
+   "collected_carousel_count": null,
+   "home_url": null,
+   "evaluated_at": null
   }
  ]
 }
