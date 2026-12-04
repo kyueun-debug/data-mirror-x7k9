@@ -1,8 +1,8 @@
 {
   "project_key": "promotion_sensing",
-  "generated_at_kst": "2026-12-04T08:15:02+09:00",
+  "generated_at_kst": "2026-12-04T09:15:02+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-11-21",
@@ -279,6 +279,29 @@
       "body_bloat_real": 0,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796256750953699",
       "summary": "2026-12-02 · 837/837 · 100.0% · 이상 없음"
+    },
+    {
+      "work_day": "2026-12-03",
+      "run_date_kst": "2026-12-04",
+      "status": "문제있음",
+      "alert_flag": true,
+      "expected_count": 837,
+      "matched_count": 813,
+      "coverage_pct": 97.13,
+      "collection_failure": 24,
+      "full_missing_retailers": 1,
+      "partial_missing_retailers": 16,
+      "step1_url_mismatch": 0,
+      "step2a_channel_type_mismatch": 0,
+      "step2b_url_duplicate": 0,
+      "step3_not_registered": 0,
+      "step5_registered_but_not_collected": 24,
+      "duplicate_real": 0,
+      "korean_real": 1,
+      "currency_real": 0,
+      "body_bloat_real": 0,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796343089736269",
+      "summary": "2026-12-03 · 813/837 · 97.1% · STEP5 24 · 완전누락 1 · 부분누락 16 · 한글오수집 1"
     }
   ]
 }
