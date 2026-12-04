@@ -1,8 +1,8 @@
 {
   "project_key": "banner_guardian",
-  "generated_at_kst": "2026-12-04T13:15:01+09:00",
+  "generated_at_kst": "2026-12-04T14:15:01+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-11-21",
@@ -147,6 +147,18 @@
       "match_rate_pct": 98.69,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796274485095309",
       "summary": "2026-12-02~2026-12-02 · 총 1597 · 정합성 98.7%"
+    },
+    {
+      "work_day": "2026-12-03",
+      "run_date_kst": "2026-12-04",
+      "status": "이상없음",
+      "alert_flag": false,
+      "total": 1641,
+      "ok_count": 1626,
+      "mismatch_count": 15,
+      "match_rate_pct": 99.09,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796360876732389",
+      "summary": "2026-12-03~2026-12-03 · 총 1641 · 정합성 99.1%"
     }
   ]
 }
