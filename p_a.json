@@ -1,8 +1,8 @@
 {
   "project_key": "major_sku",
-  "generated_at_kst": "2026-12-08T13:15:01+09:00",
+  "generated_at_kst": "2026-12-08T14:15:01+09:00",
   "window_days": 14,
-  "row_count": 11,
+  "row_count": 12,
   "rows": [
     {
       "work_day": "2026-11-25",
@@ -157,6 +157,20 @@
       "review_count": 9,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796617621174469",
       "summary": "UTC 2026-12-05 · 총 200 · 확실 9 · 의심 0"
+    },
+    {
+      "work_day": "2026-12-06",
+      "run_date_kst": "2026-12-08",
+      "status": "문제있음",
+      "alert_flag": true,
+      "population": "211",
+      "total_rows": 200,
+      "matched_count": 191,
+      "confirmed_count": 9,
+      "suspect_count": 0,
+      "review_count": 9,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796704021914819",
+      "summary": "UTC 2026-12-06 · 총 200 · 확실 9 · 의심 0"
     }
   ]
 }
