@@ -1,8 +1,8 @@
 {
   "project_key": "pr_press_release",
-  "generated_at_kst": "2026-12-09T08:15:02+09:00",
+  "generated_at_kst": "2026-12-09T09:15:02+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-11-26",
@@ -267,6 +267,28 @@
       "no_article_status": 6,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796688170509879?thread_ts=1796688170.509879&cid=C0AUF933D1C",
       "summary": "어제 13 · 재수집 24/79 · 중복 1"
+    },
+    {
+      "work_day": "2026-12-08",
+      "run_date_kst": "2026-12-09",
+      "status": "문제있음",
+      "alert_flag": false,
+      "collected": 5,
+      "total_accounts": 81,
+      "missing_total": 39,
+      "recollectable": 0,
+      "not_collected": 39,
+      "duplicate_url_groups": 1,
+      "is_anomaly": false,
+      "noart_rate_pct": 9.88,
+      "noart_total": 8,
+      "noart_exceeded": false,
+      "not_collected_status": 39,
+      "already_other_date": 31,
+      "collected_status": 3,
+      "no_article_status": 8,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796774579056309?thread_ts=1796774579.056309&cid=C0AUF933D1C",
+      "summary": "어제 5 · 재수집 39/81 · 중복 1 · 정합성 신규 3"
     }
   ]
 }

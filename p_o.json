@@ -1,8 +1,8 @@
 {
   "project_key": "search_share",
-  "generated_at_kst": "2026-12-09T08:15:02+09:00",
+  "generated_at_kst": "2026-12-09T09:15:02+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-11-26",
@@ -195,6 +195,22 @@
       "parse_fail": 127,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796688430064189",
       "summary": "어제 3,591 / 3,696 · 97.2% · 미수집 223 · 과수집 147 · 파싱실패 127"
+    },
+    {
+      "work_day": "2026-12-08",
+      "run_date_kst": "2026-12-09",
+      "status": "이상없음",
+      "alert_flag": false,
+      "collected": 3583,
+      "expected": 3696,
+      "coverage_pct": 96.94,
+      "missing_combinations": 204,
+      "missing_shortfall": 283,
+      "duplicate_combinations": 150,
+      "keyword_missing": 5,
+      "parse_fail": 115,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796774832242469",
+      "summary": "어제 3,583 / 3,696 · 96.9% · 미수집 204 · 과수집 150 · 파싱실패 115"
     }
   ]
 }
