@@ -1,8 +1,8 @@
 {
   "project_key": "social_posting",
-  "generated_at_kst": "2026-12-11T08:15:02+09:00",
+  "generated_at_kst": "2026-12-11T09:15:02+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-11-28",
@@ -255,6 +255,27 @@
       "no_article_status": 218,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796860800258709?thread_ts=1796860800.258709&cid=C0AUF933D1C",
       "summary": "어제 1,129 · 재수집 61/486 · 중복 4"
+    },
+    {
+      "work_day": "2026-12-10",
+      "run_date_kst": "2026-12-11",
+      "status": "문제있음",
+      "alert_flag": false,
+      "collected": 1545,
+      "total_targets": 486,
+      "missing_recollectable": 0,
+      "missing_not_collected": 56,
+      "duplicate_url_groups": 4,
+      "is_anomaly": false,
+      "platform_gap_count": 0,
+      "follower_anomaly_count": 1,
+      "llm_qa_count": 13,
+      "llm_disagreement_count": 0,
+      "noart_exceeded_count": 0,
+      "collected_status": 215,
+      "no_article_status": 214,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1796947200168469?thread_ts=1796947200.168469&cid=C0AUF933D1C",
+      "summary": "어제 1,545 · 재수집 56/486 · 중복 4 · 팔로워 이상 1"
     }
   ]
 }
