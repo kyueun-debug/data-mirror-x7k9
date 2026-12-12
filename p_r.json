@@ -1,25 +1,9 @@
 {
   "project_key": "archive_web_naver",
-  "generated_at_kst": "2026-12-12T23:15:03+09:00",
+  "generated_at_kst": "2026-12-13T00:15:03+09:00",
   "window_days": 14,
-  "row_count": 13,
+  "row_count": 12,
   "rows": [
-    {
-      "work_day": "2026-11-29",
-      "run_date_kst": "2026-11-30",
-      "status": "문제있음",
-      "alert_flag": true,
-      "collected": 56,
-      "expected": 56,
-      "coverage_pct": 100.0,
-      "real_missing": 0,
-      "new_missing": 0,
-      "block_count": 50,
-      "block_rate_pct": 89.29,
-      "is_anomaly": false,
-      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1795998612846579?thread_ts=1795998612.846579&cid=C0AUF933D1C",
-      "summary": "어제 56 / 56 · 100.0% · 차단률 89% (≥ 25%)"
-    },
     {
       "work_day": "2026-11-30",
       "run_date_kst": "2026-12-01",
