@@ -988,5 +988,95 @@
   "target_count": 6,
   "source": "targets.py",
   "recorded_at": "2026-12-11T09:15:04+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:africa",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "africa",
+  "target_count": 4,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:china",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "china",
+  "target_count": 8,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:eu",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "eu",
+  "target_count": 100,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:japan",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "japan",
+  "target_count": 8,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:korea",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "korea",
+  "target_count": 10,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:latam",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "latam",
+  "target_count": 34,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:mena",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "mena",
+  "target_count": 28,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:na",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "na",
+  "target_count": 40,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:seao",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "seao",
+  "target_count": 50,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
+ },
+ {
+  "record_id": "target_count:2026-12-12:swa",
+  "record_type": "region_target_count",
+  "curr_date": "2026-12-12",
+  "region": "swa",
+  "target_count": 6,
+  "source": "targets.py",
+  "recorded_at": "2026-12-12T09:15:03+09:00"
  }
 ]
