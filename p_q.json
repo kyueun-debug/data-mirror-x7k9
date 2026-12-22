@@ -1,8 +1,8 @@
 {
   "project_key": "archive_web_target",
-  "generated_at_kst": "2026-12-22T17:15:04+09:00",
+  "generated_at_kst": "2026-12-22T18:15:03+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-12-09",
@@ -159,6 +159,19 @@
       "post_noon_new_count": 0,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0BAXJQSFAP/p1797843613060119?thread_ts=1797843613.060119&cid=C0BAXJQSFAP",
       "summary": "UTC 2026-12-20 · 매핑 4,108/4,108 · 100.0% · 이상 없음"
+    },
+    {
+      "work_day": "2026-12-21",
+      "run_date_kst": "2026-12-22",
+      "status": "이상없음",
+      "alert_flag": false,
+      "active_count": 4108,
+      "mapped_count": 4108,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "post_noon_new_count": 0,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0BAXJQSFAP/p1797930013331549?thread_ts=1797930013.331549&cid=C0BAXJQSFAP",
+      "summary": "UTC 2026-12-21 · 매핑 4,108/4,108 · 100.0% · 이상 없음"
     }
   ]
 }
