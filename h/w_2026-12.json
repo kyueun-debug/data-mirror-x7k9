@@ -5058,5 +5058,27 @@
   "base_match_type": "exact_match",
   "base_brand": "OTHER",
   "base_product_name": ""
+ },
+ {
+  "대상일": "2026-12-23",
+  "home_share_task_id": "01MAE1XWKS4BNFEDDJ0W2J51W3",
+  "retailer_id": "pureplayer_seao_savina_vietnam_shopee",
+  "device": "Mobile",
+  "type": "Carousel",
+  "collected_at": "2026-12-22 05:00:05",
+  "owner_brand": "SAMSUNG",
+  "product_name": "galaxy z flip8",
+  "text_extracted": "[\"SAMCENTER\",\"Thế giới Samsung trong tầm tay\",\"Shopee Mall\",\"ĐIỆN THOẠI CHÍNH HÃNG\",\"DEAL NGON CHÍNH HIỆU\",\"VOUCHER LÊN ĐẾN 20%\",\"BẢO HÀNH CHÍNH HÃNG\",\"FREESHIP\",\"Galaxy\",\"Galaxy AI\",\"Galaxy Z Flip8\"]",
+  "ai_brand": "SAMSUNG",
+  "ai_product": "",
+  "ai_reason": "SAMCENTER 정품 Galaxy 라인업(S Ultra·Flip·Tab·Watch) 단일 브랜드, 구체 모델명 텍스트 없음",
+  "brand_ok": "True",
+  "prod_ok": "False",
+  "status": "mismatch",
+  "img": "https://kurve-imgs.s3.ap-northeast-2.amazonaws.com/home-share/2026/12/22/05/01416cfa-e3d9-4925-8015-4b585862491flocal.png",
+  "base_image": "https://kurve-imgs.s3.ap-northeast-2.amazonaws.com/home-share/2026/12/19/05/0ad5e9b0-e784-4395-bf0d-559e429d81cclocal.png",
+  "base_match_type": "exact_match",
+  "base_brand": "SAMSUNG",
+  "base_product_name": "galaxy z flip8"
  }
 ]
