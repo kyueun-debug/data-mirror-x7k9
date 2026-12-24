@@ -1,8 +1,8 @@
 {
   "project_key": "archive_web_naver",
-  "generated_at_kst": "2026-12-24T10:15:04+09:00",
+  "generated_at_kst": "2026-12-24T11:15:04+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-12-11",
@@ -195,6 +195,22 @@
       "is_anomaly": false,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1797988694734209?thread_ts=1797988694.734209&cid=C0AUF933D1C",
       "summary": "어제 56 / 56 · 100.0% · 차단률 43% (≥ 25%)"
+    },
+    {
+      "work_day": "2026-12-23",
+      "run_date_kst": "2026-12-24",
+      "status": "이상없음",
+      "alert_flag": false,
+      "collected": 56,
+      "expected": 56,
+      "coverage_pct": 100.0,
+      "real_missing": 0,
+      "new_missing": 0,
+      "block_count": 10,
+      "block_rate_pct": 17.86,
+      "is_anomaly": false,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798075132151529?thread_ts=1798075132.151529&cid=C0AUF933D1C",
+      "summary": "어제 56 / 56 · 100.0% · 신규 0건 자연 제외"
     }
   ]
 }
