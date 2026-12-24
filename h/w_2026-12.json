@@ -5080,5 +5080,27 @@
   "base_match_type": "exact_match",
   "base_brand": "SAMSUNG",
   "base_product_name": "galaxy z flip8"
+ },
+ {
+  "대상일": "2026-12-24",
+  "home_share_task_id": "01MAH22292E95TYT8Q74M2DZS3",
+  "retailer_id": "retailer_mena_sesar_saudiarabia_jarirmkt",
+  "device": "Mobile",
+  "type": "Carousel",
+  "collected_at": "2026-12-23 09:00:04",
+  "owner_brand": "SAMSUNG",
+  "product_name": "",
+  "text_extracted": "[\"YEAR-END OFFERS\",\"Discount\",\"up to\",\"44%\",\"on smartphones\",\"SAMSUNG\",\"*Offer valid until 5 January 2027\",\"*Offer valid on selected items only\"]",
+  "ai_brand": "OTHER",
+  "ai_product": "",
+  "ai_reason": "STEP 1 멀티브랜드 (Samsung + Huawei/타브랜드 폰)",
+  "brand_ok": "False",
+  "prod_ok": "True",
+  "status": "mismatch",
+  "img": "https://kurve-imgs.s3.ap-northeast-2.amazonaws.com/home-share/2026/12/23/09/f8ffb63b-17d6-4ac0-b960-63615bc9070blocal.png",
+  "base_image": "",
+  "base_match_type": "",
+  "base_brand": "",
+  "base_product_name": ""
  }
 ]
