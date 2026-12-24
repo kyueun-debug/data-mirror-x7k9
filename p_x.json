@@ -1,8 +1,8 @@
 {
  "project_key": "homeshare_target_count",
- "generated_at_kst": "2026-12-24T08:15:06+09:00",
+ "generated_at_kst": "2026-12-24T09:15:05+09:00",
  "window_days": 35,
- "row_count": 340,
+ "row_count": 350,
  "rows": [
   {
    "record_id": "target_count:2026-11-20:africa",
@@ -3063,6 +3063,96 @@
    "target_count": 6,
    "source": "targets.py",
    "recorded_at": "2026-12-23T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:africa",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "africa",
+   "target_count": 4,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:china",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "china",
+   "target_count": 8,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:eu",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "eu",
+   "target_count": 100,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:japan",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "japan",
+   "target_count": 8,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:korea",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "korea",
+   "target_count": 10,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:latam",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "latam",
+   "target_count": 34,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:mena",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "mena",
+   "target_count": 28,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:na",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "na",
+   "target_count": 40,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:seao",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "seao",
+   "target_count": 50,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
+  },
+  {
+   "record_id": "target_count:2026-12-24:swa",
+   "record_type": "region_target_count",
+   "curr_date": "2026-12-24",
+   "region": "swa",
+   "target_count": 6,
+   "source": "targets.py",
+   "recorded_at": "2026-12-24T09:15:05+09:00"
   }
  ]
 }
