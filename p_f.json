@@ -1,31 +1,9 @@
 {
   "project_key": "pr_press_release",
-  "generated_at_kst": "2026-12-26T23:15:02+09:00",
+  "generated_at_kst": "2026-12-27T00:15:02+09:00",
   "window_days": 14,
-  "row_count": 13,
+  "row_count": 12,
   "rows": [
-    {
-      "work_day": "2026-12-13",
-      "run_date_kst": "2026-12-14",
-      "status": "문제있음",
-      "alert_flag": false,
-      "collected": 5,
-      "total_accounts": 81,
-      "missing_total": 19,
-      "recollectable": 0,
-      "not_collected": 19,
-      "duplicate_url_groups": 1,
-      "is_anomaly": false,
-      "noart_rate_pct": 7.41,
-      "noart_total": 6,
-      "noart_exceeded": false,
-      "not_collected_status": 19,
-      "already_other_date": 55,
-      "collected_status": 1,
-      "no_article_status": 6,
-      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1797206583633609?thread_ts=1797206583.633609&cid=C0AUF933D1C",
-      "summary": "어제 5 · 재수집 19/81"
-    },
     {
       "work_day": "2026-12-14",
       "run_date_kst": "2026-12-15",

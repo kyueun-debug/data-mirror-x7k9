@@ -1,24 +1,9 @@
 {
   "project_key": "homeshare_dup",
-  "generated_at_kst": "2026-12-26T23:15:02+09:00",
+  "generated_at_kst": "2026-12-27T00:15:02+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 11,
   "rows": [
-    {
-      "work_day": "2026-12-13",
-      "run_date_kst": "2026-12-15",
-      "status": "이상없음",
-      "alert_flag": false,
-      "scanned_total": 388,
-      "candidate_groups": 1,
-      "candidate_items": 2,
-      "confirmed_groups": 0,
-      "confirmed_items": 0,
-      "final_suspect_groups": 0,
-      "final_suspect_items": 0,
-      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1797312639824409",
-      "summary": "UTC 2026-12-13 · 스캔 388건 · 의심 없음"
-    },
     {
       "work_day": "2026-12-14",
       "run_date_kst": "2026-12-16",
