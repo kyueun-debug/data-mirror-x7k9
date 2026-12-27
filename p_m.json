@@ -1,8 +1,8 @@
 {
   "project_key": "google_shopping",
-  "generated_at_kst": "2026-12-27T09:15:03+09:00",
+  "generated_at_kst": "2026-12-27T10:15:03+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-12-14",
@@ -159,6 +159,19 @@
       "brand_dip_count": 0,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798247354891199?thread_ts=1798247354.891199&cid=C0AUF933D1C",
       "summary": "어제 9,357 (전일 10,051) · dip 없음"
+    },
+    {
+      "work_day": "2026-12-26",
+      "run_date_kst": "2026-12-27",
+      "status": "이상없음",
+      "alert_flag": false,
+      "collected": 9395,
+      "prev_collected": 9357,
+      "is_anomaly": false,
+      "country_dip_count": 0,
+      "brand_dip_count": 0,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798333754516479?thread_ts=1798333754.516479&cid=C0AUF933D1C",
+      "summary": "어제 9,395 (전일 9,357) · dip 없음"
     }
   ]
 }
