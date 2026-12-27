@@ -1,6 +1,6 @@
 {
   "project_key": "promotion_sensing",
-  "generated_at_kst": "2026-12-27T12:15:03+09:00",
+  "generated_at_kst": "2026-12-27T13:15:03+09:00",
   "window_days": 14,
   "row_count": 13,
   "rows": [
@@ -283,11 +283,11 @@
     {
       "work_day": "2026-12-26",
       "run_date_kst": "2026-12-27",
-      "status": "문제있음",
-      "alert_flag": true,
+      "status": "이상없음",
+      "alert_flag": false,
       "expected_count": 837,
-      "matched_count": 815,
-      "coverage_pct": 97.37,
+      "matched_count": 837,
+      "coverage_pct": 100.0,
       "collection_failure": 33,
       "full_missing_retailers": 1,
       "partial_missing_retailers": 21,
@@ -295,13 +295,13 @@
       "step2a_channel_type_mismatch": 0,
       "step2b_url_duplicate": 0,
       "step3_not_registered": 0,
-      "step5_registered_but_not_collected": 22,
+      "step5_registered_but_not_collected": 0,
       "duplicate_real": 1,
       "korean_real": 0,
       "currency_real": 2,
       "body_bloat_real": 0,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798334513902079",
-      "summary": "2026-12-26 · 815/837 · 97.4% · STEP5 22 · 완전누락 1 · 부분누락 21 · 중복 1 · 통화 2"
+      "summary": "2026-12-26 · 837/837 · 100.0% · 이상 없음 (지연수집 22건 정상 처리, 12-27 정정)"
     }
   ]
 }
