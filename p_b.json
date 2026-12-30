@@ -1,8 +1,8 @@
 {
   "project_key": "archive_app",
-  "generated_at_kst": "2026-12-30T09:15:03+09:00",
+  "generated_at_kst": "2026-12-30T10:15:02+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-12-17",
@@ -171,6 +171,20 @@
       "quality_pct": 100.0,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798506087704959",
       "summary": "UTC 2026-12-28 · 총 360 · Mismatch 0 · NotFound 36 (정합성 무관)"
+    },
+    {
+      "work_day": "2026-12-29",
+      "run_date_kst": "2026-12-30",
+      "status": "이상없음",
+      "alert_flag": false,
+      "total_rows": 360,
+      "passed_count": 303,
+      "notfound_count": 36,
+      "mismatch_count": 1,
+      "rejected_count": 20,
+      "quality_pct": 99.7,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798592482969429",
+      "summary": "UTC 2026-12-29 · 총 360 · Mismatch 0 · NotFound 36 (정합성 무관)"
     }
   ]
 }
