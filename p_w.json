@@ -1,8 +1,8 @@
 {
  "project_key": "homeshare_banner_mismatch",
- "generated_at_kst": "2026-12-30T14:15:06+09:00",
+ "generated_at_kst": "2026-12-30T15:15:06+09:00",
  "window_days": 14,
- "row_count": 44,
+ "row_count": 46,
  "rows": [
   {
    "대상일": "2026-12-17",
@@ -971,6 +971,50 @@
    "base_match_type": "similar_match",
    "base_brand": "APPLE",
    "base_product_name": "iphone duo"
+  },
+  {
+   "대상일": "2026-12-30",
+   "home_share_task_id": "01MAZVV6G2WTKV8569HQP2C2XW",
+   "retailer_id": "carrier_kor_sec_korea_kt",
+   "device": "PC",
+   "type": "Carousel",
+   "collected_at": "2026-12-29 03:00:04",
+   "owner_brand": "OTHER",
+   "product_name": "",
+   "text_extracted": "[\"폴더블8 출시 100일 특별 감사제\",\"혜택 종료까지 단 3일!\",\"네이버페이 10만원 + Google AI Pro 구독권 증정!\",\"자세히 보기\",\"첫 6개월 0원!\",\"Google AI Pro\",\"N pay\",\"10만원\",\"3 / 5\"]",
+   "ai_brand": "SAMSUNG",
+   "ai_product": "galaxy z fold8",
+   "ai_reason": "STEP 4-0 ② 폴더블8=galaxy z fold8, 통신사 기기 판매 메인",
+   "brand_ok": "False",
+   "prod_ok": "False",
+   "status": "mismatch",
+   "img": "https://kurve-imgs.s3.ap-northeast-2.amazonaws.com/home-share/2026/12/29/03/4d3f18aa-9a6b-4e63-9b6a-0e78988221b4local.png",
+   "base_image": "https://kurve-imgs.s3.ap-northeast-2.amazonaws.com/home-share/2026/12/28/03/b2a2750e-b16e-4378-9a49-269ae70821e3local.png",
+   "base_match_type": "similar_match",
+   "base_brand": "SAMSUNG",
+   "base_product_name": "galaxy z fold8"
+  },
+  {
+   "대상일": "2026-12-30",
+   "home_share_task_id": "01MAZVV6JQ0EZ36ZR4QE908EGD",
+   "retailer_id": "carrier_kor_sec_korea_u+",
+   "device": "PC",
+   "type": "Carousel",
+   "collected_at": "2026-12-29 03:00:04",
+   "owner_brand": "OTHER",
+   "product_name": "",
+   "text_extracted": "[\"새해는 활짝 열고, iPhone은 새롭게\",\"새로운 Apple로 시작하세요\",\"U+공식온라인스토어에서만 만나는\",\"최대 혜택, 지금 확인하세요\",\"자세히보기\",\"4 / 6\",\"12°\",\"9:41\",\"수요일\",\"1\",\"Channel St\",\"8:01\",\"tv\",\"지하창고 사일로의 비밀 - Silo\",\"정보\",\"에피소드\",\"계속 보기\"]",
+   "ai_brand": "APPLE",
+   "ai_product": "",
+   "ai_reason": "STEP 4-0 ② 통신사+iPhone/Apple 텍스트, 기기 Apple 로고",
+   "brand_ok": "False",
+   "prod_ok": "True",
+   "status": "mismatch",
+   "img": "https://kurve-imgs.s3.ap-northeast-2.amazonaws.com/home-share/2026/12/29/03/01f2333e-3995-4372-915c-33f6d4b3e2felocal.png",
+   "base_image": "",
+   "base_match_type": "",
+   "base_brand": "",
+   "base_product_name": ""
   }
  ]
 }
