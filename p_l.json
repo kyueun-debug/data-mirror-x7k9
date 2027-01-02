@@ -1,8 +1,8 @@
 {
   "project_key": "promotion_sensing_ocr",
-  "generated_at_kst": "2027-01-02T09:15:03+09:00",
+  "generated_at_kst": "2027-01-02T10:15:04+09:00",
   "window_days": 14,
-  "row_count": 12,
+  "row_count": 13,
   "rows": [
     {
       "work_day": "2026-12-20",
@@ -195,6 +195,22 @@
       "missing_total": 25,
       "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798764931637249",
       "summary": "UTC 2026-12-31 · 수집 5/5 · 정합성 93.6% · 누락 25"
+    },
+    {
+      "work_day": "2027-01-01",
+      "run_date_kst": "2027-01-02",
+      "status": "문제있음",
+      "alert_flag": true,
+      "collected": 5,
+      "expected": 5,
+      "overall_consistency_pct": 94.9,
+      "part1_consistency_pct": 88.2,
+      "part2_consistency_pct": 97.0,
+      "part3_consistency_pct": 99.3,
+      "total_images_checked": 410,
+      "missing_total": 21,
+      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1798851313377539",
+      "summary": "UTC 2027-01-01 · 수집 5/5 · 정합성 94.9% · 누락 21"
     }
   ]
 }
