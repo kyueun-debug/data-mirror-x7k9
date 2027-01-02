@@ -1,26 +1,9 @@
 {
   "project_key": "google_shopping_kw",
-  "generated_at_kst": "2027-01-02T23:15:04+09:00",
+  "generated_at_kst": "2027-01-03T00:15:04+09:00",
   "window_days": 14,
-  "row_count": 13,
+  "row_count": 12,
   "rows": [
-    {
-      "work_day": "2026-12-20",
-      "run_date_kst": "2026-12-21",
-      "status": "문제있음",
-      "alert_flag": true,
-      "total": 90,
-      "active_total": 90,
-      "active_ok": 83,
-      "coverage_pct": 92.22,
-      "missing_count": 0,
-      "quality_issue_count": 7,
-      "phase2_active": 30,
-      "phase2_total": 30,
-      "phase2_pending": 0,
-      "slack_permalink": "https://enhans-21.slack.com/archives/C0AUF933D1C/p1797813485813259",
-      "summary": "UTC 2026-12-20 · 활성 83/90 · 92.2% · 누락 0 · 품질 7"
-    },
     {
       "work_day": "2026-12-21",
       "run_date_kst": "2026-12-22",
